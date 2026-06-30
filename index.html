@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">MARVELFLIX</div>
+
+        <div class="search-container">
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="search-input"
+                    class="search-input"
+                    placeholder="Search Movie..."
+                >
+            </div>
+
+            <div class="filters">
+
+                <select id="genrefilter">
+                    <option value="">All Genres</option>
+                </select>
+
+                <select id="yearfilter">
+                    <option value="">All Years</option>
+                </select>
+
+                <select id="sortfilter">
+                    <option value="">Sort By</option>
+                    <option value="popularity.desc">Most Popular</option>
+                    <option value="vote_average.desc">Highest Rated</option>
+                    <option value="release_date.desc">Latest Released</option>
+                    <option value="title.asc">A-Z</option>
+                </select>
+
+            </div>
+
+            <button class="clear-btn" id="clearBtn">
+                Clear All
+            </button>
+
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Trending Section -->
+        <section id="trendingSection">
+
+            <h2 class="section-title">
+                🔥 Trending Now
+            </h2>
+
+            <div class="carousel-container">
+
+                <button class="carousel-btn prev" id="trendingPrev">
+                    &lt;
+                </button>
+
+                <div class="carousel" id="trendingCarousel">
+                    <div class="loading">
+                        Loading Trending Movies...
+                    </div>
+                </div>
+
+                <button class="carousel-btn next" id="trendingNext">
+                    &gt;
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Discover Section -->
+        <section id="randomSection">
+
+            <h2 class="section-title" id="randomSectionTitle">
+                🎬 Discover Movies
+            </h2>
+
+            <div class="movies-grid" id="moviesGrid">
+                <div class="loading">
+                    Loading Movies...
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
